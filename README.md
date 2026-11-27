@@ -1,4 +1,4 @@
-# K2s-Jar-Scanner
+# Jar-Scanner
 Gives you a list of embedded mods within mods and also scans for MCreator
 This is completely safe to use, it only ever calls read functions and never write. You can read through the file if you want to.
 Report issues on the isses page
